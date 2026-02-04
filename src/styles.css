@@ -1,1 +1,57 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root {
+  /* Color Palette */
+  --primary-color: #2ecc71; /* A vibrant green */
+  --primary-color-dark: #27ae60;
+  --background-color: #f0f4f0; /* Light green-gray */
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --shadow-color: #e0e0e0;
+  --success-color: #2ecc71;
+  --warning-color: #f1c40f;
+  --danger-color: #e74c3c;
+  --light-gray: #ecf0f1;
+
+  /* Typography */
+  --font-family: 'Montserrat', sans-serif;
+  --header-font-weight: 700;
+  --body-font-weight: 400;
+
+  /* Effects */
+  --card-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  --transition-speed: 0.3s;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Add a subtle texture to the background */
+  background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--header-font-weight);
+  color: var(--primary-color-dark);
+}
+
+button {
+  font-family: var(--font-family);
+  transition: all var(--transition-speed) ease;
+}
+
+/* Global component styles */
+.btn-save {
+  background: linear-gradient(45deg, var(--primary-color), var(--primary-color-dark));
+  box-shadow: 0 4px 10px rgba(46, 204, 113, 0.4);
+  transform: translateY(0);
+}
+
+.btn-save:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(46, 204, 113, 0.5);
+}
